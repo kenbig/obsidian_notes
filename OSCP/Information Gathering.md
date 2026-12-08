@@ -141,3 +141,6 @@ $ nmap -v -p 139,445 --script smb-os-discovery 192.168.50.152
 C:\>net view \\dc01 /all
 ```
 %% list all shares running on dc01 from windows client machine %%
+
+
+#### SMTP enumeration
