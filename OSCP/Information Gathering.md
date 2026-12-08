@@ -182,3 +182,15 @@ print(result)
 s.close()
 ```
 %% smpty.py script that opens a TCP socket, connects to the SMTP server, and issues a VRFY command for a given username %%
+
+```
+$ python3 smtp.py root 192.168.50.8
+```
+%% example usage with the script %%
+
+```
+PS C:\Windows\system32> dism /online /Enable-Feature /FeatureName:TelnetClient
+C:\Windows\system32>telnet 192.168.50.8 25
+```
+%% if you are admin you can enable telnet using the first command, if not admin transfer telnet from another computer and run above command %%
+
