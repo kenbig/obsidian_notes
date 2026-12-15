@@ -220,4 +220,4 @@ $ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.25.4.2.1.2
 $ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.25.6.3.1.2
 $ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.6.13.1.3
 ```
-%% command queries a specific MIB sub-tree that is mapped to all the local user account names. Second one %%
+%% command queries a specific MIB sub-tree that is mapped to all the local user account names. Second one enumerates all currently-running processes, third one all software installed on the machine, fourth one all current TCP listening ports. %%
