@@ -194,3 +194,18 @@ C:\Windows\system32>telnet 192.168.50.8 25
 ```
 %% if you are admin you can enable telnet using the first command, if not admin transfer telnet from another computer and run above command %%
 
+#### SNMP enumeration
+```
+$ sudo nmap -sU --open -p 161 192.168.50.1-254 -oG open-snmp.txt
+```
+%% To scan for open SNMP ports, we can run nmap, using the -sU option to perform UDP scanning and the --open option to limit the output and display only open ports. %%
+
+```
+$ echo public > community
+$ echo private >> community
+$ echo manager >> community
+$ for ip in $(seq 1 254); do echo 192.168.50.$ip; done > ips
+$ onesixtyone -c community -i ips
+```
+%% Alternatively, we can use a tool such as onesixtyone, which will attempt a brute force attack against a list of IP addresses. First, we must build text files containing community strings and the IP addresses we wish to scan.%%
+
