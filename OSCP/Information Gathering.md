@@ -209,3 +209,15 @@ $ onesixtyone -c community -i ips
 ```
 %% Alternatively, we can use a tool such as onesixtyone, which will attempt a brute force attack against a list of IP addresses. First, we must build text files containing community strings and the IP addresses we wish to scan.%%
 
+```
+$ snmpwalk -c public -v1 -t 10 192.168.50.151
+```
+%% This command enumerates the entire MIB tree using the -c option to specify the community string, and -v to specify the SNMP version number, as well as the -t 10 option to increase the timeout period to 10 seconds %%
+
+```
+$ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.4.1.77.1.2.25
+$ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.25.4.2.1.2
+$ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.25.6.3.1.2
+$ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.6.13.1.3
+```
+%% command queries a specific MIB sub-tree that is mapped to all the local user account names. Second one %%
