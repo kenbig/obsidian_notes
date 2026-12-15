@@ -227,3 +227,4 @@ $ snmpwalk -c public -v1 192.168.50.151 1.3.6.1.2.1.6.13.1.3
 ```
 $ gobuster dns -d megacorpone.com -w wordlist.txt -t 10
 ```
+%% use AI to generate a wordlist then gobuster to brute force subdomains %%
